@@ -1,0 +1,11 @@
+Customer_ID,Age,Gender,Product,Quantity,Price,Purchase_Date
+101,22,Female,Laptop,1,50000,2026-01-05
+102,25,Male,Mobile,2,15000,2026-01-10
+103,28,Female,Headphones,1,2000,2026-01-15
+104,35,Male,Laptop,1,55000,2026-02-02
+105,24,Female,Mobile,1,18000,2026-02-08
+106,30,Male,Headphones,3,1500,2026-02-12
+107,27,Female,Tablet,1,22000,2026-03-01
+108,32,Male,Mobile,2,16000,2026-03-05
+109,23,Female,Laptop,1,48000,2026-03-10
+110,29,Male,Tablet,1,25000,2026-03-15
